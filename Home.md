@@ -1,4 +1,4 @@
-# ****Welcome to the ArduinoWebserver wiki!
+# **Welcome to the ArduinoWebserver wiki!**
 
 ## Simple Webserver for Arduino
 ### --> tested with Arduino Mega 2560
