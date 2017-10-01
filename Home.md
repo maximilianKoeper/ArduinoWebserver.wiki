@@ -4,6 +4,14 @@
 ### --> tested with Arduino Mega 2560
 [Project Website](https://koeper-max.de/arduinowebserver/)
 
+***
+TODO
+* Clean up Code
+* Improve GUI
+* Implement FTP
+***
+
+
 [![Screenshot (1/3)](https://s26.postimg.org/pg6484zjd/IMG_20170908_114519_475.jpg)](https://postimg.org/image/deaqdzqat/)
 
 [![Screenshot (2/2)](https://s26.postimg.org/ntops9nft/IMG_20170908_003044_989.jpg)](https://postimg.org/image/gqgucni05/)
